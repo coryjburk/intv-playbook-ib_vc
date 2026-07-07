@@ -4,7 +4,13 @@
 
 A single-file, browser-based interview preparation tool for MBA candidates recruiting into Investment Banking Associate roles. 100 questions across two tracks, 16 strategic frameworks, voice practice with simulated AI scoring, and a persistent readiness dashboard — all client-side, no build step, no server, no student data leaving the browser.
 
-**Live tool:** deploy `Intv Playbook - IB.html` to any static host (GitHub Pages recommended). Companion tool to the Private Equity Interview Playbook; both use the same architecture and can coexist on the same origin.
+---
+
+**Live tool:** 
+
+**[Intv Playbook - IB (vC)]( https://coryjburk.github.io/intv-playbook-ib_vc/  )**
+
+_Companion tool to the Private Equity Interview Playbook; both use the same architecture and can coexist on the same origin._
 
 ---
 
