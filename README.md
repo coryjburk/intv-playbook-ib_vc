@@ -6,9 +6,7 @@ A single-file, browser-based interview preparation tool for MBA candidates recru
 
 ---
 
-**Live tool:** 
-
-**[Intv Playbook - IB (vC)]( https://coryjburk.github.io/intv-playbook-ib_vc/  )**
+**▶ Live tool:** **[Intv Playbook - IB (vC)]( https://coryjburk.github.io/intv-playbook-ib_vc/)**
 
 _Companion tool to the Private Equity Interview Playbook; both use the same architecture and can coexist on the same origin._
 
@@ -182,4 +180,5 @@ The localStorage key is namespaced, so this tool and the PE playbook can live on
 
 ---
 
-*Full-Time MBA • David Eccles School of Business • University of Utah. For coaching questions, contact the MBA Career Management team.*
+Developed by Cory Burk, Senior Manager, Program Management · Full-Time MBA Program · David Eccles School of Business.
+© 2026 University of Utah, David Eccles School of Business. All rights reserved.
